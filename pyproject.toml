@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "game-loc-agents"
+version = "0.1.0"
+description = "OpenAI Agents SDK game localization pipeline for EN to ZH."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Game Loc Agents Contributors" }]
+dependencies = [
+  "openai-agents>=0.6.0",
+  "openai>=2.0.0",
+  "pydantic>=2.7",
+  "pandas>=2.2",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2",
+  "build>=1.2",
+]
+
+[project.scripts]
+game-loc-agents = "game_loc_agents.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/game_loc_agents"]

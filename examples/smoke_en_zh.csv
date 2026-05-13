@@ -1,0 +1,5 @@
+row_id,source,context
+menu.start,Start Game,main menu button
+hud.coins,Collect {count} coins,hud objective
+dialog.warn,<b>Warning</b>: Low health,system warning
+empty,,empty source preservation

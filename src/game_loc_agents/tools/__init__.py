@@ -1,0 +1,1 @@
+"""Deterministic function tools."""
